@@ -1,0 +1,13 @@
+# ignore enviroment files
+client/.env
+server/.env
+
+# Ignore node_modules folders anywhere
+**/node_modules/
+
+# Ignore build folders
+client/dist
+server/dist
+
+# Ignore logs
+*.log
